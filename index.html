@@ -1160,23 +1160,32 @@
         });
     </script>
 
-    <!-- ==================== FIREBASE AUTH (ቋሚ Login & Register) ==================== -->
+    <!-- ==================== FIREBASE AUTH & ANALYTICS ==================== -->
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-analytics.js";
         import {
             getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword,
             onAuthStateChanged, signOut, updateProfile
         } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
 
-        // እነዚህን ከ Firebase Console -> Project Settings ወስደህ ቀይር
         const firebaseConfig = {
-            apiKey: "YOUR_API_KEY",
-            authDomain: "YOUR_PROJECT.firebaseapp.com",
-            projectId: "YOUR_PROJECT_ID",
-            appId: "YOUR_APP_ID"
+            apiKey: "AIzaSyDCN4tCC_Pe2_-oLN0GDXok76TJNrw6Og8",
+            authDomain: "dilla-kidanemhret-church.firebaseapp.com",
+            projectId: "dilla-kidanemhret-church",
+            storageBucket: "dilla-kidanemhret-church.firebasestorage.app",
+            messagingSenderId: "257968403406",
+            appId: "1:257968403406:web:db685c160e349d0951f19f",
+            measurementId: "G-CK0Y8JQWRD"
         };
 
         const app = initializeApp(firebaseConfig);
+        try {
+            getAnalytics(app);
+        } catch (e) {
+            // Analytics may be skipped on unsupported environments
+        }
+
         const auth = getAuth(app);
 
         onAuthStateChanged(auth, (user) => {
