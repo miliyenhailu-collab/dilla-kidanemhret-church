@@ -765,8 +765,7 @@
                             </div>
                         </div>
 
-                        <!-- የFormspree IDህን YOUR_FORM_ID ላይ ቀይር -->
-                        <form id="prayer-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" onsubmit="submitPrayerForm(event)" class="space-y-5">
+                        <form id="prayer-form" action="https://formspree.io/f/mbgyapel" method="POST" onsubmit="submitPrayerForm(event)" class="space-y-5">
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                 <div>
                                     <label for="senderName" class="block text-sm font-bold text-eotc-charcoal mb-1.5">ስም (የክርስትና ስም ጨምሮ)</label>
@@ -1116,13 +1115,6 @@
         async function submitPrayerForm(e) {
             e.preventDefault();
             const form = e.target;
-            if (form.action.includes('YOUR_FORM_ID')) {
-                form.classList.add('hidden');
-                document.getElementById('form-confirmation').classList.remove('hidden');
-                showToast('ማሳሰቢያ፡ የFormspree ID ገና አልተቀየረም።');
-                lucide.createIcons();
-                return;
-            }
             try {
                 const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
                 if (res.ok) {
