@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="am" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./kidiye.png">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Serif Ethiopic & Noto Sans Ethiopic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;500;600;700&family=Noto+Serif+Ethiopic:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Ethiopic"', 'sans-serif'],
+                        serif: ['"Noto Serif Ethiopic"', 'serif'],
+                    },
+                    colors: {
+                        eotc: {
+                            crimson: '#7A1C1C',
+                            crimsonDark: '#521111',
+                            gold: '#C8963E',
+                            goldLight: '#E5B85C',
+                            parchment: '#FAF7F0',
+                            parchmentDark: '#F0E9D8',
+                            green: '#1F5E3B',
+                            charcoal: '#221C18',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans Ethiopic', sans-serif;
+            background-color: #FAF7F0;
+            color: #221C18;
+        }
+        h1, h2, h3, h4, .font-liturgical {
+            font-family: 'Noto Serif Ethiopic', serif;
+        }
+        /* Traditional Ethiopian Tibeb Geometric Border */
+        .tibeb-border {
+            height: 10px;
+            background: repeating-linear-gradient(
+                90deg,
+                #7A1C1C 0px,
+                #7A1C1C 18px,
+                #C8963E 18px,
+                #C8963E 24px,
+                #1F5E3B 24px,
+                #1F5E3B 42px,
+                #C8963E 42px,
+                #C8963E 48px,
+                #FAF7F0 48px,
+                #FAF7F0 54px
+            );
+        }
+        .tibeb-thin {
+            height: 5px;
+            background: repeating-linear-gradient(
+                90deg,
+                #1F5E3B 0px,
+                #1F5E3B 14px,
+                #C8963E 14px,
+                #C8963E 20px,
+                #7A1C1C 20px,
+                #7A1C1C 34px,
+                #C8963E 34px,
+                #C8963E 40px
+            );
+        }
+        /* Updated Hero Background with Corrected Church Photo */
+        .hero-liturgical {
+            background-color: #1C1410;
+            background-image:
+                linear-gradient(to bottom, rgba(28, 20, 16, 0.80), rgba(82, 17, 17, 0.86)),
+                url('./kidiye2.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        /* Basic Image Drag & Selection Protection */
+        img {
+            -webkit-user-drag: none;
+            user-select: none;
+        }
+        .card-elevate {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .card-elevate:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-eotc-crimson selection:text-white overflow-hidden">
+
+    <!-- ==================== AUTH OVERLAY (LOGIN & REGISTER) ==================== -->
+    <div id="auth-overlay" class="fixed inset-0 z-[100] bg-eotc-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-eotc-parchment border-2 border-eotc-gold/60 rounded-3xl max-w-md w-full shadow-2xl overflow-hidden my-auto">
+            <div class="tibeb-thin w-full"></div>
+            <div class="p-6 sm:p-8">
+                <!-- Logo & Church Name -->
+                <div class="text-center mb-6">
+                    <div class="w-16 h-16 rounded-full border-2 border-eotc-gold shadow-md mx-auto mb-3 bg-eotc-crimson flex items-center justify-center overflow-hidden">
+                        <img src="./kidiye.png"
+                             alt="የቤተክርስቲያን አርማ"
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <svg class="hidden w-9 h-9 text-eotc-goldLight" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32 4L35 12H41L37 17L40 22H34V27H39L44 23V29L50 26L48 32L50 38L44 35V41L39 37H34V44H39L35 50L32 58L29 50L25 44H30V37H25L20 41V35L14 38L16 32L14 26L20 29V23L25 27H30V22H24L27 17L23 12H29L32 4Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h2 class="font-liturgical text-xl font-bold text-eotc-charcoal leading-snug">
+                        ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል
+                    </h2>
+                    <p class="text-xs text-eotc-crimson font-semibold mt-1">የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን</p>
+                </div>
+
+                <!-- Switch Tabs -->
+                <div class="grid grid-cols-2 gap-2 bg-eotc-parchmentDark p-1 rounded-xl mb-5 border border-eotc-gold/30">
+                    <button id="tab-login" onclick="switchAuthTab('login')" class="py-2 rounded-lg text-sm font-bold bg-eotc-crimson text-white shadow transition-all cursor-pointer">
+                        ግባ (Login)
+                    </button>
+                    <button id="tab-register" onclick="switchAuthTab('register')" class="py-2 rounded-lg text-sm font-bold text-eotc-charcoal hover:bg-white/60 transition-all cursor-pointer">
+                        ተመዝገብ (Register)
+                    </button>
+                </div>
+
+                <!-- Error / Success Alert -->
+                <div id="auth-alert" class="hidden mb-4 p-3 rounded-xl text-xs font-semibold"></div>
+
+                <!-- LOGIN FORM -->
+                <form id="login-form" onsubmit="handleLogin(event)" class="space-y-4">
+                    <div>
+                        <label for="login-email" class="block text-xs font-bold text-eotc-charcoal mb-1.5">ኢሜይል ወይም ስልክ ቁጥር</label>
+                        <input type="text" id="login-email" required placeholder="name@example.com ወይም +251..."
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/20 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label for="login-password" class="block text-xs font-bold text-eotc-charcoal mb-1.5">የይለፍ ቃል (Password)</label>
+                        <input type="password" id="login-password" required placeholder="••••••••"
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/20 outline-none text-sm">
+                    </div>
+                    <button type="submit" class="w-full bg-eotc-crimson hover:bg-eotc-crimsonDark text-white border border-eotc-gold/50 font-bold py-3.5 rounded-xl shadow-lg transition-all cursor-pointer">
+                        ወደ ዌብሳይቱ ግባ
+                    </button>
+                </form>
+
+                <!-- REGISTER FORM -->
+                <form id="register-form" onsubmit="handleRegister(event)" class="hidden space-y-4">
+                    <div>
+                        <label for="reg-name" class="block text-xs font-bold text-eotc-charcoal mb-1.5">ሙሉ ስም</label>
+                        <input type="text" id="reg-name" required placeholder="ሙሉ ስምዎን ያስገቡ"
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/20 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label for="reg-email" class="block text-xs font-bold text-eotc-charcoal mb-1.5">ኢሜይል ወይም ስልክ ቁጥር</label>
+                        <input type="text" id="reg-email" required placeholder="name@example.com ወይም +251..."
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/20 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label for="reg-password" class="block text-xs font-bold text-eotc-charcoal mb-1.5">የይለፍ ቃል (ቢያንስ 4 ፊደላት/ቁጥሮች)</label>
+                        <input type="password" id="reg-password" minlength="4" required placeholder="የይለፍ ቃል ይፍጠሩ"
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/20 outline-none text-sm">
+                    </div>
+                    <button type="submit" class="w-full bg-eotc-green hover:bg-emerald-800 text-white border border-eotc-gold/50 font-bold py-3.5 rounded-xl shadow-lg transition-all cursor-pointer">
+                        ተመዝግበህ ግባ
+                    </button>
+                </form>
+
+                <!-- Guest Skip Option -->
+                <div class="mt-5 pt-4 border-t border-eotc-gold/25 text-center">
+                    <button onclick="enterAsGuest()" class="text-xs font-semibold text-stone-600 hover:text-eotc-crimson underline cursor-pointer">
+                        ያለ ምዝገባ እንደ እንግዳ ይቀጥሉ
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== STICKY TOP NAVIGATION ==================== -->
+    <header class="sticky top-0 z-50 bg-eotc-charcoal/95 backdrop-blur-md text-eotc-parchment shadow-xl">
+        <div class="tibeb-thin w-full"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo: kidiye.png with SVG fallback -->
+                <a href="#home" class="flex items-center gap-3.5 group">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-eotc-crimson to-eotc-crimsonDark border-2 border-eotc-gold flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform shrink-0 overflow-hidden">
+                        <img src="./kidiye.png"
+                             alt="የቤተክርስቲያን አርማ"
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <svg class="hidden w-8 h-8 text-eotc-goldLight" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32 4L35 12H41L37 17L40 22H34V27H39L44 23V29L50 26L48 32L50 38L44 35V41L39 37H34V44H39L35 50L32 58L29 50L25 44H30V37H25L20 41V35L14 38L16 32L14 26L20 29V23L25 27H30V22H24L27 17L23 12H29L32 4Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                            <circle cx="32" cy="32" r="4.5" stroke="currentColor" stroke-width="2"/>
+                            <path d="M32 14V20M32 44V50M20 32H26M38 32H44" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-liturgical text-base sm:text-lg font-bold text-white leading-tight">ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል</span>
+                        <span class="block text-xs text-eotc-goldLight font-medium">የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-6">
+                    <a href="#home" class="text-sm font-medium text-stone-200 hover:text-eotc-goldLight transition-colors py-2">መነሻ</a>
+                    <a href="#about" class="text-sm font-medium text-stone-200 hover:text-eotc-goldLight transition-colors py-2">ስለ ደብራችን</a>
+                    <a href="#ministries" class="text-sm font-medium text-stone-200 hover:text-eotc-goldLight transition-colors py-2">አገልግሎቶች</a>
+                    <a href="#schedule" class="text-sm font-medium text-stone-200 hover:text-eotc-goldLight transition-colors py-2">የቅዳሴና የጸሎት ሰዓታት</a>
+                    <a href="#feasts" class="text-sm font-medium text-stone-200 hover:text-eotc-goldLight transition-colors py-2">በዓላት</a>
+                    <a href="#contact" class="text-sm font-medium text-stone-200 hover:text-eotc-goldLight transition-colors py-2">የጸሎት መልዕክት</a>
+                </nav>
+
+                <!-- Action Buttons & Mobile Menu Trigger -->
+                <div class="flex items-center gap-2.5">
+                    <button onclick="openLiveModal()" class="hidden sm:inline-flex items-center gap-2 bg-eotc-crimson hover:bg-red-800 text-white border border-eotc-gold/60 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md transition-all cursor-pointer">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-300 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-eotc-goldLight"></span>
+                        </span>
+                        <span>የቀጥታ ስርጭት</span>
+                    </button>
+
+                    <button id="logout-btn" onclick="handleLogout()" class="hidden sm:inline-flex items-center gap-1.5 bg-stone-800 hover:bg-stone-700 text-eotc-goldLight border border-eotc-gold/40 font-semibold text-xs px-3 py-2.5 rounded-xl transition-all cursor-pointer">
+                        <i data-lucide="log-out" class="w-4 h-4"></i>
+                        <span>ውጣ</span>
+                    </button>
+
+                    <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-stone-200 hover:text-white hover:bg-stone-800 transition-colors" aria-label="ሜኑ">
+                        <i data-lucide="menu" id="icon-open" class="w-6 h-6"></i>
+                        <i data-lucide="x" id="icon-close" class="w-6 h-6 hidden"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-eotc-charcoal border-t border-stone-800 px-4 pt-3 pb-6 space-y-2 shadow-2xl">
+            <a href="#home" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-stone-800 hover:text-eotc-goldLight">መነሻ</a>
+            <a href="#about" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-stone-800 hover:text-eotc-goldLight">ስለ ደብራችን</a>
+            <a href="#ministries" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-stone-800 hover:text-eotc-goldLight">አገልግሎቶች</a>
+            <a href="#schedule" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-stone-800 hover:text-eotc-goldLight">የቅዳሴና የጸሎት ሰዓታት</a>
+            <a href="#feasts" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-stone-800 hover:text-eotc-goldLight">በዓላት</a>
+            <a href="#contact" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-stone-800 hover:text-eotc-goldLight">የጸሎት መልዕክት</a>
+            <div class="pt-3 space-y-2">
+                <button onclick="closeMobileMenu(); openLiveModal();" class="w-full flex items-center justify-center gap-2 bg-eotc-crimson text-white border border-eotc-gold font-semibold py-3.5 px-5 rounded-xl">
+                    <i data-lucide="youtube" class="w-5 h-5 text-eotc-goldLight"></i>
+                    <span>የቀጥታ ስርጭት (YouTube / Live)</span>
+                </button>
+                <button onclick="closeMobileMenu(); handleLogout();" class="w-full flex items-center justify-center gap-2 bg-stone-800 text-eotc-goldLight border border-eotc-gold/40 font-semibold py-3 px-5 rounded-xl">
+                    <i data-lucide="log-out" class="w-4 h-4"></i>
+                    <span>ውጣ (Logout)</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-liturgical relative text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32 relative z-10 text-center">
+
+            <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-eotc-charcoal/80 border border-eotc-gold/50 text-eotc-goldLight text-xs sm:text-sm font-semibold mb-6 shadow-lg">
+                <span>✠ በስመ አብ ወወልድ ወመንፈስ ቅዱስ አሐዱ አምላክ አሜን! ✠</span>
+            </div>
+
+            <h1 class="font-liturgical text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight max-w-4xl mx-auto mb-6 drop-shadow">
+                እንኳን ወደ <span class="text-eotc-goldLight">ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል</span> የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን በሰላም መጡ
+            </h1>
+
+            <div class="max-w-2xl mx-auto bg-eotc-charcoal/75 backdrop-blur-md border border-eotc-gold/40 rounded-2xl p-6 mb-10 shadow-2xl">
+                <p class="font-liturgical text-lg sm:text-xl text-amber-50 leading-relaxed mb-2">
+                    “ወደ እግዚአብሔር ቤት እንሂድ ባሉኝ ጊዜ ደስ አለኝ።”
+                </p>
+                <span class="text-eotc-goldLight font-bold text-sm">— መዝሙረ ዳዊት 122፥1</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#schedule" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-eotc-gold hover:bg-eotc-goldLight text-eotc-charcoal font-bold text-base px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-105">
+                    <i data-lucide="clock" class="w-5 h-5"></i>
+                    <span>የቅዳሴ ሰዓታትን ይመልከቱ</span>
+                </a>
+                <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-eotc-crimson/90 hover:bg-eotc-crimson text-white border border-eotc-gold/60 font-bold text-base px-8 py-4 rounded-2xl shadow-xl transition-all hover:scale-105">
+                    <i data-lucide="scroll-text" class="w-5 h-5 text-eotc-goldLight"></i>
+                    <span>የጸሎት ርዕስ ይላኩ</span>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto mt-16 pt-8 border-t border-white/15 text-left">
+                <div class="flex items-center gap-4 bg-eotc-charcoal/70 p-4 rounded-2xl border border-eotc-gold/25">
+                    <div class="p-3 rounded-xl bg-eotc-crimson text-eotc-goldLight shrink-0">
+                        <i data-lucide="church" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-stone-300">ዘወትር እሑድ ቅዳሴ</p>
+                        <p class="text-sm font-bold text-white">ከንጋቱ 12:00 ሰዓት ጀምሮ</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 bg-eotc-charcoal/70 p-4 rounded-2xl border border-eotc-gold/25">
+                    <div class="p-3 rounded-xl bg-eotc-green text-white shrink-0">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-stone-300">ወርኃዊ የቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል</p>
+                        <p class="text-sm font-bold text-white">በየወሩ በ16 እና በ13 ቀን</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 bg-eotc-charcoal/70 p-4 rounded-2xl border border-eotc-gold/25">
+                    <div class="p-3 rounded-xl bg-eotc-gold text-eotc-charcoal shrink-0">
+                        <i data-lucide="map-pin" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-stone-300">አድራሻችን</p>
+                        <p class="text-sm font-bold text-white">ዲላ ዋለሜ፣ ኢትዮጵያ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tibeb-border w-full"></div>
+    </section>
+
+    <!-- ==================== ABOUT US (ስለ ደብራችን) ==================== -->
+     <section id="about" class="py-20 lg:py-28 bg-eotc-parchment">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-eotc-gold/40 bg-eotc-charcoal">
+                        <img src="https://images.unsplash.com/photo-1580674285054-bed31e145f59?auto=format&fit=crop&w=900&q=80"
+                             onerror="this.src='https://placehold.co/600x720/7A1C1C/FAF7F0?text=ደብረ+ሰላም+ቅዱስ+ሚካኤል'"
+                             alt="የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን"
+                             class="w-full h-[430px] sm:h-[490px] object-cover opacity-90">
+                        <div class="absolute inset-0 bg-gradient-to-t from-eotc-charcoal via-eotc-charcoal/30 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8 text-white">
+                            <div class="tibeb-thin w-24 rounded-full mb-3"></div>
+                            <p class="text-eotc-goldLight font-bold text-sm mb-1">ሐዋርያዊትና ጥንታዊት ቤተክርስቲያን</p>
+                            <p class="font-liturgical text-lg font-bold leading-snug">
+                                “ሃይማኖት አንዲት ናት፣ ጥምቀትም አንዲት ናት” — ኤፌሶን 4፥5
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-eotc-crimson/10 border border-eotc-crimson/20 text-eotc-crimson text-xs font-bold">
+                        <span>✠ ስለ ደብራችን ታሪክና ተልዕኮ</span>
+                    </div>
+
+                    <h2 class="font-liturgical text-3xl sm:text-4xl font-extrabold text-eotc-charcoal leading-tight">
+                        የአበውን ቀኖናና ሥርዓተ ቤተክርስቲያን ጠብቃ የምታገለግል ታሪካዊ ደብር
+                    </h2>
+
+                    <p class="text-stone-700 text-base sm:text-lg leading-relaxed">
+                       ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን የቅዱሳን አባቶቻችንን ሐዋርያዊ ትውፊት፣ ዶግማና ቀኖና ጠብቃ ለምዕመናን መንፈሳዊ አገልግሎት የምትሰጥ ቅድስት ሥፍራ ናት። በደብራችን ዘወትር ሥርዓተ ቅዳሴ፣ ማኅሌት፣ ሰዓታት እና የወንጌል ትምህርት በስፋት ይሰጣል።
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                        <div class="bg-white p-5 rounded-2xl border border-eotc-gold/30 shadow-sm">
+                            <div class="w-10 h-10 rounded-xl bg-eotc-crimson text-eotc-goldLight flex items-center justify-center mb-3">
+                                <i data-lucide="flame" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="font-liturgical font-bold text-base text-eotc-charcoal mb-1.5">ሥርዓተ አምልኮ</h3>
+                            <p class="text-xs text-stone-600 leading-relaxed">
+                                የቅዱስ ያሬድን ጣዕመ ዜማና ጥንታዊውን የቅዳሴ ሥርዓት ጠብቆ እግዚአብሔርን ማምለክ።
+                            </p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-2xl border border-eotc-gold/30 shadow-sm">
+                            <div class="w-10 h-10 rounded-xl bg-eotc-green text-white flex items-center justify-center mb-3">
+                                <i data-lucide="book-open" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="font-liturgical font-bold text-base text-eotc-charcoal mb-1.5">የአብነት ትምህርት ቤት</h3>
+                            <p class="text-xs text-stone-600 leading-relaxed">
+                                የንባብ፣ የዜማ፣ የቅኔና የመጻሕፍት ትርጓሜ ትምህርቶችን ለተተኪው ትውልድ ማስተላለፍ።
+                            </p>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-2xl border border-eotc-gold/30 shadow-sm">
+                            <div class="w-10 h-10 rounded-xl bg-eotc-gold text-eotc-charcoal flex items-center justify-center mb-3">
+                                <i data-lucide="users" class="w-5 h-5"></i>
+                            </div>
+                            <h3 class="font-liturgical font-bold text-base text-eotc-charcoal mb-1.5">ሰንበት ትምህርት ቤት</h3>
+                            <p class="text-xs text-stone-600 leading-relaxed">
+                                ሕፃናትና ወጣቶች በኦርቶዶክሳዊ ሥነ-ምግባርና በቃለ እግዚአብሔር ታንጸው እንዲያድጉ ማድረግ።
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MINISTRIES & SACRAMENTS ==================== -->
+    <section id="ministries" class="py-20 lg:py-28 bg-eotc-parchmentDark/60 border-t border-eotc-gold/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-eotc-crimson/10 border border-eotc-crimson/20 text-eotc-crimson text-xs font-bold mb-4">
+                    <span>✠ አገልግሎቶችና ምሥጢራተ ቤተክርስቲያን</span>
+                </div>
+                <h2 class="font-liturgical text-3xl sm:text-4xl font-extrabold text-eotc-charcoal mb-4">
+                    በደብራችን የሚሰጡ መንፈሳዊ አገልግሎቶች
+                </h2>
+                <p class="text-stone-700 text-base sm:text-lg">
+                    ስለ እያንዳንዱ አገልግሎት፣ አስፈላጊ ቅድመ ሁኔታዎችና የቀጠሮ ሰዓታት ዝርዝር መረጃ ለማግኘት ካርዶቹን ይጫኑ።
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <div onclick="openServiceModal('liturgy')" class="card-elevate bg-white rounded-3xl p-7 border border-eotc-gold/35 shadow-sm hover:shadow-xl hover:border-eotc-crimson cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-eotc-crimson text-eotc-goldLight flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                            <i data-lucide="church" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="font-liturgical text-xl font-bold text-eotc-charcoal mb-2.5 group-hover:text-eotc-crimson transition-colors">
+                            ሥርዓተ ቅዳሴና ማኅሌት
+                        </h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                            ዘወትር እሑድ፣ በአጽዋማት (ረቡዕና ዓርብ) እንዲሁም በወርኃዊና ዓመታዊ በዓላት የሚከናወን ሥርዓተ ቅዳሴ፣ ሰዓታትና ማኅሌት።
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm font-bold text-eotc-crimson">
+                        <span>ዝርዝር መረጃ ይመልከቱ</span>
+                        <i data-lucide="arrow-left" class="w-4 h-4 rotate-180 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openServiceModal('baptism')" class="card-elevate bg-white rounded-3xl p-7 border border-eotc-gold/35 shadow-sm hover:shadow-xl hover:border-eotc-crimson cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-eotc-green text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                            <i data-lucide="droplets" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="font-liturgical text-xl font-bold text-eotc-charcoal mb-2.5 group-hover:text-eotc-crimson transition-colors">
+                            ምሥጢረ ጥምቀትና ንስሐ
+                        </h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                            ለሕፃናት (በ40 እና በ80 ቀን) የሚፈጸም ክርስትና የማንሣት ሥርዓት፣ እንዲሁም የንስሐ አባት የመያዝና የምክር አገልግሎት።
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm font-bold text-eotc-crimson">
+                        <span>ቅድመ ሁኔታዎችን ይመልከቱ</span>
+                        <i data-lucide="arrow-left" class="w-4 h-4 rotate-180 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openServiceModal('matrimony')" class="card-elevate bg-white rounded-3xl p-7 border border-eotc-gold/35 shadow-sm hover:shadow-xl hover:border-eotc-crimson cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-eotc-gold text-eotc-charcoal flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                            <i data-lucide="crown" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="font-liturgical text-xl font-bold text-eotc-charcoal mb-2.5 group-hover:text-eotc-crimson transition-colors">
+                            ሥርዓተ ተክሊል (ቅዱስ ጋብቻ)
+                        </h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                            በቅዱስ ቁርባንና በጸሎተ ተክሊል የሚፈጸም ክርስቲያናዊ ጋብቻ፣ እንዲሁም ከጋብቻ በፊት የሚሰጥ የትዳር ትምህርት።
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm font-bold text-eotc-crimson">
+                        <span>ቅድመ ሁኔታዎችን ይመልከቱ</span>
+                        <i data-lucide="arrow-left" class="w-4 h-4 rotate-180 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openServiceModal('sundayschool')" class="card-elevate bg-white rounded-3xl p-7 border border-eotc-gold/35 shadow-sm hover:shadow-xl hover:border-eotc-crimson cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-eotc-crimson text-eotc-goldLight flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                            <i data-lucide="music" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="font-liturgical text-xl font-bold text-eotc-charcoal mb-2.5 group-hover:text-eotc-crimson transition-colors">
+                            የሰንበት ትምህርት ቤት
+                        </h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                            ለሕፃናት፣ ለወጣቶችና ለጎልማሶች የሚሰጥ ተከታታይ የሃይማኖት ትምህርት፣ መንፈሳዊ መዝሙርና የአገልግሎት ሥልጠና።
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm font-bold text-eotc-crimson">
+                        <span>ዝርዝር መረጃ ይመልከቱ</span>
+                        <i data-lucide="arrow-left" class="w-4 h-4 rotate-180 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openServiceModal('abinet')" class="card-elevate bg-white rounded-3xl p-7 border border-eotc-gold/35 shadow-sm hover:shadow-xl hover:border-eotc-crimson cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-eotc-charcoal text-eotc-goldLight flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                            <i data-lucide="book-open-check" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="font-liturgical text-xl font-bold text-eotc-charcoal mb-2.5 group-hover:text-eotc-crimson transition-colors">
+                            የአብነት ትምህርት ቤት
+                        </h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                            የንባብ ቤት (ፊደል፣ ዳዊት፣ ውዳሴ ማርያም)፣ የዜማ ቤት (ጾመ ድጓ፣ ምዕራፍ፣ ቅዳሴ) እና የቅኔ ጉባኤ ትምህርት።
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm font-bold text-eotc-crimson">
+                        <span>ዝርዝር መረጃ ይመልከቱ</span>
+                        <i data-lucide="arrow-left" class="w-4 h-4 rotate-180 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <div onclick="openServiceModal('charity')" class="card-elevate bg-white rounded-3xl p-7 border border-eotc-gold/35 shadow-sm hover:shadow-xl hover:border-eotc-crimson cursor-pointer group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-eotc-green text-white flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                            <i data-lucide="heart-handshake" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="font-liturgical text-xl font-bold text-eotc-charcoal mb-2.5 group-hover:text-eotc-crimson transition-colors">
+                            የበጎ አድራጎትና የአረጋውያን እንክብካቤ
+                        </h3>
+                        <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                            አቅመ ደካማ አረጋውያንን፣ ሕሙማንንና ወላጅ አልባ ሕፃናትን በምግብ፣ በአልባሳትና በሕክምና የመርዳት ክርስቲያናዊ ተግባር።
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm font-bold text-eotc-crimson">
+                        <span>ዝርዝር መረጃ ይመልከቱ</span>
+                        <i data-lucide="arrow-left" class="w-4 h-4 rotate-180 group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LITURGICAL & PRAYER SCHEDULE ==================== -->
+    <section id="schedule" class="py-20 lg:py-28 bg-eotc-charcoal text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-eotc-gold/20 border border-eotc-gold/40 text-eotc-goldLight text-xs font-bold mb-4">
+                        <span>✠ ሳምንታዊና ወርኃዊ መርሐ-ግብር</span>
+                    </div>
+                    <h2 class="font-liturgical text-3xl sm:text-4xl font-extrabold text-white">
+                        የቅዳሴ፣ የማኅሌትና የጸሎት ሰዓታት
+                    </h2>
+                </div>
+                <p class="text-stone-300 max-w-md text-sm sm:text-base">
+                    ምዕመናን በሰዓቱ ተገኝተው ከጸሎቱ፣ ከሥርዓተ ቅዳሴውና ከቃለ እግዚአብሔር በረከት እንዲሳተፉ በአክብሮት እንጠራለን።
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-stone-900/90 border-2 border-eotc-gold/50 rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-eotc-crimson text-eotc-goldLight text-xs font-bold px-4 py-1.5 rounded-bl-2xl border-b border-l border-eotc-gold/40">
+                        የሰንበት አገልግሎት
+                    </div>
+                    <span class="text-eotc-goldLight font-bold text-sm">ዘወትር እሑድ</span>
+                    <h3 class="font-liturgical text-2xl font-bold text-white mt-1 mb-4">የእሑድ ሥርዓተ ቅዳሴና ጉባኤ</h3>
+                    <ul class="space-y-3 text-sm text-stone-200">
+                        <li class="flex items-center justify-between bg-stone-800/80 px-4 py-2.5 rounded-xl">
+                            <span>ማኅሌትና ሰዓታት</span>
+                            <span class="font-bold text-eotc-goldLight">ሌሊት 10፡00 ሰዓት</span>
+                        </li>
+                        <li class="flex items-center justify-between bg-stone-800/80 px-4 py-2.5 rounded-xl">
+                            <span>ሥርዓተ ቅዳሴ</span>
+                            <span class="font-bold text-eotc-goldLight">ንጋት 12፡00 ሰዓት</span>
+                        </li>
+                        <li class="flex items-center justify-between bg-stone-800/80 px-4 py-2.5 rounded-xl">
+                            <span>ስብከተ ወንጌልና የሰ/ት/ቤት መዝሙር</span>
+                            <span class="font-bold text-eotc-goldLight">ጠዋት 3፡00 ሰዓት</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-stone-900/70 border border-stone-700 hover:border-eotc-gold/40 rounded-3xl p-6 sm:p-8 transition-colors">
+                    <span class="text-eotc-goldLight font-bold text-sm">የአጽዋማት ቀናት</span>
+                    <h3 class="font-liturgical text-2xl font-bold text-white mt-1 mb-4">ረቡዕ እና ዓርብ ሥርዓተ ቅዳሴ</h3>
+                    <p class="text-stone-300 text-sm leading-relaxed mb-5">
+                        በየሳምንቱ ረቡዕ እና ዓርብ እንዲሁም በዐቢይ ጾምና በሌሎች አጽዋማት ዘወትር ሥርዓተ ቅዳሴ ይቀደሳል።
+                    </p>
+                    <div class="bg-stone-800/80 px-4 py-3.5 rounded-xl flex items-center justify-between text-sm">
+                        <span class="text-stone-200">የቅዳሴ መግቢያ ሰዓት</span>
+                        <span class="font-bold text-eotc-goldLight">ንጋት 12፡00 - 2፡30 ሰዓት</span>
+                    </div>
+                </div>
+
+                <div class="bg-stone-900/70 border border-stone-700 hover:border-eotc-gold/40 rounded-3xl p-6 sm:p-8 transition-colors">
+                    <span class="text-eotc-goldLight font-bold text-sm">ወርኃዊ በዓላት</span>
+                    <h3 class="font-liturgical text-2xl font-bold text-white mt-1 mb-4">የንግሥ በዓላት መርሐ-ግብር</h3>
+                    <p class="text-stone-300 text-sm leading-relaxed mb-5">
+                        ወር በገባ በ13 (የቅዱስ ሩፋኤል)፣ በ21 (የእመቤታችን ቅድስት ድንግል ማርያም) እና በ16 (ቅድስት ኪዳነ ምህረት) ታላቅ መንፈሳዊ አገልግሎት ይከናወናል።
+                    </p>
+                    <div class="bg-stone-800/80 px-4 py-3.5 rounded-xl flex items-center justify-between text-sm">
+                        <span class="text-stone-200">ማኅሌት፣ ቅዳሴና ንግሥ</span>
+                        <span class="font-bold text-eotc-goldLight">ሌሊት 9፡00 ሰዓት ጀምሮ</span>
+                    </div>
+                </div>
+
+                <div class="bg-stone-900/70 border border-stone-700 hover:border-eotc-gold/40 rounded-3xl p-6 sm:p-8 transition-colors">
+                    <span class="text-eotc-goldLight font-bold text-sm">የምሽት ጉባኤ</span>
+                    <h3 class="font-liturgical text-2xl font-bold text-white mt-1 mb-4">የሰርክ ጸሎትና ስብከተ ወንጌል</h3>
+                    <p class="text-stone-300 text-sm leading-relaxed mb-5">
+                        ከሥራ መልስ ምዕመናን በሰርክ ጸሎት፣ በያሬዳዊ ዝማሬና በተከታታይ የመጽሐፍ ቅዱስ ትምህርት የሚታነጹበት ጉባኤ ነው።
+                    </p>
+                    <div class="bg-stone-800/80 px-4 py-3.5 rounded-xl flex items-center justify-between text-sm">
+                        <span class="text-stone-200">ዘወትር ሐሙስ እና ቅዳሜ</span>
+                        <span class="font-bold text-eotc-goldLight">ከምሽቱ 11፡00 - 1፡00 ሰዓት</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== UPCOMING ORTHODOX FEASTS ==================== -->
+    <section id="feasts" class="py-20 lg:py-28 bg-eotc-parchment">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-eotc-green/15 border border-eotc-green/30 text-eotc-green text-xs font-bold mb-4">
+                    <span>✠ ዓበይት በዓላትና ጉባኤያት</span>
+                </div>
+                <h2 class="font-liturgical text-3xl sm:text-4xl font-extrabold text-eotc-charcoal mb-4">
+                    መጪ ዓበይት የቤተክርስቲያን በዓላት
+                </h2>
+                <p class="text-stone-700 text-base sm:text-lg">
+                    በቅርቡ የሚከበሩ ታላላቅ ክብረ በዓላትን ይመልከቱ፤ እንዲሁም “በዓሉን አስታውሰኝ” የሚለውን ቁልፍ በመጫን ማስታወሻ ያስቀምጡ።
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl overflow-hidden border border-eotc-gold/40 shadow-md flex flex-col">
+                    <div class="bg-eotc-crimson p-6 text-white flex items-center justify-between">
+                        <div>
+                            <span class="text-xs font-bold text-eotc-goldLight uppercase">ታኅሣሥ</span>
+                            <p class="font-liturgical text-3xl font-extrabold">19 ቀን</p>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-white/15 text-amber-100 text-xs font-semibold">ዓመታዊ ክብረ በዓል</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+                        <div>
+                            <h3 class="font-liturgical text-xl font-bold text-eotc-charcoal mb-2">የሊቀ መላእክት ቅዱስ ገብርኤል ዓመታዊ ክብረ በዓል</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed">
+                                ሠለስቱ ደቂቅን ከእቶን እሳት ያዳነበት ዓመታዊ ክብረ በዓል ከዋዜማው ጀምሮ በማኅሌት፣ በቅዳሴና በታላቅ ንግሥ ይከበራል።
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-stone-100 space-y-3">
+                            <div class="flex items-center gap-2 text-xs text-stone-600">
+                                <i data-lucide="clock" class="w-4 h-4 text-eotc-crimson"></i>
+                                <span>ዋዜማ ከ11፡00 | ዕለቱ ከሌሊቱ 9፡00 ጀምሮ</span>
+                            </div>
+                            <button id="remind-btn-1" onclick="toggleReminder(1, 'ታኅሣሥ 19 የቅዱስ ገብርኤል ክብረ በዓል')" class="w-full py-2.5 px-4 rounded-xl border border-eotc-crimson text-eotc-crimson hover:bg-eotc-crimson hover:text-white font-bold text-xs transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                                <i data-lucide="bell" class="w-4 h-4"></i>
+                                <span>በዓሉን አስታውሰኝ</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden border border-eotc-gold/40 shadow-md flex flex-col">
+                    <div class="bg-eotc-green p-6 text-white flex items-center justify-between">
+                        <div>
+                            <span class="text-xs font-bold text-amber-200 uppercase">ታኅሣሥ</span>
+                            <p class="font-liturgical text-3xl font-extrabold">29 ቀን</p>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-white/15 text-white text-xs font-semibold">ዐቢይ በዓል</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+                        <div>
+                            <h3 class="font-liturgical text-xl font-bold text-eotc-charcoal mb-2">በዓለ ልደቱ ለእግዚእነ ኢየሱስ ክርስቶስ (ገና)</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed">
+                                የጌታችንና የመድኃኒታችን የኢየሱስ ክርስቶስ የልደት በዓል በሌሊት ማኅሌት፣ በበገና ዝማሬና በሥርዓተ ቅዳሴ በድምቀት ይከበራል።
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-stone-100 space-y-3">
+                            <div class="flex items-center gap-2 text-xs text-stone-600">
+                                <i data-lucide="clock" class="w-4 h-4 text-eotc-green"></i>
+                                <span>ከሌሊቱ 8፡00 ሰዓት ጀምሮ እስከ ንጋት</span>
+                            </div>
+                            <button id="remind-btn-2" onclick="toggleReminder(2, 'ታኅሣሥ 29 የጌታችን ልደት (ገና)')" class="w-full py-2.5 px-4 rounded-xl border border-eotc-green text-eotc-green hover:bg-eotc-green hover:text-white font-bold text-xs transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                                <i data-lucide="bell" class="w-4 h-4"></i>
+                                <span>በዓሉን አስታውሰኝ</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden border border-eotc-gold/40 shadow-md flex flex-col">
+                    <div class="bg-eotc-charcoal p-6 text-white flex items-center justify-between">
+                        <div>
+                            <span class="text-xs font-bold text-eotc-goldLight uppercase">ጥር</span>
+                            <p class="font-liturgical text-3xl font-extrabold">10 - 11</p>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-eotc-gold/25 text-eotc-goldLight text-xs font-semibold">የአደባባይ በዓል</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+                        <div>
+                            <h3 class="font-liturgical text-xl font-bold text-eotc-charcoal mb-2">ከተራ እና በዓለ ጥምቀት</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed">
+                                ጥር 10 ቀን ታቦተ ሕጉ በታላቅ ዝማሬና ዕልልታ ወደ ባሕረ ጥምቀት የሚወርድበት ከተራ፣ በማግሥቱ ጥር 11 ሥርዓተ ጥምቀት ይከናወናል።
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-stone-100 space-y-3">
+                            <div class="flex items-center gap-2 text-xs text-stone-600">
+                                <i data-lucide="clock" class="w-4 h-4 text-eotc-gold"></i>
+                                <span>ከተራ ከቀኑ 9፡00 | ጥምቀት ከሌሊቱ 10፡00</span>
+                            </div>
+                            <button id="remind-btn-3" onclick="toggleReminder(3, 'ጥር 11 በዓለ ጥምቀት')" class="w-full py-2.5 px-4 rounded-xl border border-eotc-charcoal text-eotc-charcoal hover:bg-eotc-charcoal hover:text-white font-bold text-xs transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                                <i data-lucide="bell" class="w-4 h-4"></i>
+                                <span>በዓሉን አስታውሰኝ</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRAYER REQUEST, TITHE/DONATION & CONTACT ==================== -->
+    <section id="contact" class="py-20 lg:py-28 bg-eotc-parchmentDark/70 border-t border-eotc-gold/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-eotc-crimson/10 border border-eotc-crimson/20 text-eotc-crimson text-xs font-bold mb-3">
+                            <span>✠ ዐሥራት በኩራትና መገኛ</span>
+                        </div>
+                        <h2 class="font-liturgical text-3xl font-extrabold text-eotc-charcoal mb-3">
+                            ለቤተክርስቲያን አገልግሎት ድጋፍና የደብራችን መገኛ
+                        </h2>
+                        <p class="text-stone-700 text-sm leading-relaxed">
+                            ለቤተክርስቲያን ሕንፃ ማሠሪያ፣ ለአብነት ትምህርት ቤት ተማሪዎች እና ለበጎ አድራጎት ዐሥራት በኩራትዎንና ስጦታዎን ከታች ባሉት የባንክ ሂሳቦች ማስገባት ይችላሉ።
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 border-2 border-eotc-gold/50 shadow-md space-y-4">
+                        <div class="flex items-center gap-3 pb-3 border-b border-stone-100">
+                            <div class="w-10 h-10 rounded-xl bg-eotc-gold/20 text-eotc-crimson flex items-center justify-center">
+                                <i data-lucide="landmark" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-liturgical font-bold text-base text-eotc-charcoal">ዐሥራት በኩራትና የልማት ሂሳብ</h3>
+                                <p class="text-xs text-stone-500">ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል ቤተክርስቲያን</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-eotc-parchment p-3.5 rounded-2xl border border-eotc-gold/30 flex items-center justify-between gap-3">
+                            <div>
+                                <span class="block text-xs font-bold text-eotc-crimson">የኢትዮጵያ ንግድ ባንክ (CBE)</span>
+                                <span id="cbe-account" class="font-mono text-base font-bold text-eotc-charcoal tracking-wider">1000618140397</span>
+                            </div>
+                            <button onclick="copyAccount('1000618140397', 'የንግድ ባንክ ሂሳብ ቁጥር')" class="px-3.5 py-2 rounded-xl bg-eotc-charcoal hover:bg-eotc-crimson text-white text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <span>ቅዳ (Copy)</span>
+                            </button>
+                        </div>
+
+                        <div class="bg-eotc-parchment p-3.5 rounded-2xl border border-eotc-gold/30 flex items-center justify-between gap-3">
+                            <div>
+                                <span class="block text-xs font-bold text-eotc-green">ቴሌብር (Telebirr)</span>
+                                <span id="telebirr-account" class="font-mono text-base font-bold text-eotc-charcoal tracking-wider">0948289888</span>
+                            </div>
+                            <button onclick="copyAccount('0948289888', 'የቴሌብር ቁጥር')" class="px-3.5 py-2 rounded-xl bg-eotc-green hover:bg-emerald-800 text-white text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <span>ቅዳ (Copy)</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 border border-eotc-gold/30 shadow-sm space-y-4 text-sm">
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-eotc-crimson shrink-0 mt-0.5"></i>
+                            <div>
+                                <strong class="block text-eotc-charcoal">አድራሻችን፡</strong>
+                                <span class="text-stone-600"> ዲላ ፣ ዋለሜ፣ ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል ቤተክርስቲያን ሰበካ ጉባኤ ጽ/ቤት</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="phone-call" class="w-5 h-5 text-eotc-crimson shrink-0 mt-0.5"></i>
+                            <div>
+                                <strong class="block text-eotc-charcoal">የሰበካ ጉባኤ ጽ/ቤት ስልክ፡</strong>
+                                <span class="text-stone-600">+251 948 28 98 88 / +251 988 70 46 96</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-3xl p-6 sm:p-10 border border-eotc-gold/40 shadow-xl">
+                        <div class="flex items-center gap-3.5 mb-6">
+                            <div class="w-12 h-12 rounded-2xl bg-eotc-crimson text-eotc-goldLight flex items-center justify-center shrink-0">
+                                <i data-lucide="scroll-text" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-liturgical text-2xl font-bold text-eotc-charcoal">የጸሎት ርዕስና የአገልግሎት ቀጠሮ መላኪያ</h3>
+                                <p class="text-stone-500 text-xs sm:text-sm">በቅዳሴ ሰዓት እንዲጸለይልዎት ወይም የጥምቀትና የንስሐ አባት ቀጠሮ ለመያዝ ቅጹን ይሙሉ።</p>
+                            </div>
+                        </div>
+
+                        <!-- የFormspree ሊንክህን YOUR_FORM_ID በሚለው ቦታ ቀይር -->
+                        <form id="prayer-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" onsubmit="submitPrayerForm(event)" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="senderName" class="block text-sm font-bold text-eotc-charcoal mb-1.5">ስም (የክርስትና ስም ጨምሮ)</label>
+                                    <input type="text" id="senderName" name="name" required placeholder="ለምሳሌ፡ ገብረ ሚካኤል / ወለተ ማርያም" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/15 outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label for="senderPhone" class="block text-sm font-bold text-eotc-charcoal mb-1.5">ስልክ ቁጥር *</label>
+                                    <input type="tel" id="senderPhone" name="phone" required placeholder="09..." class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/15 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <!-- ከስልኩ በታች የተጨመረ ኢሜይል -->
+                            <div>
+                                <label for="senderEmail" class="block text-sm font-bold text-eotc-charcoal mb-1.5">ኢሜይል (Email)</label>
+                                <input type="email" id="senderEmail" name="email" placeholder="example@gmail.com" class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/15 outline-none text-sm">
+                            </div>
+
+                            <div>
+                                <label for="serviceCategory" class="block text-sm font-bold text-eotc-charcoal mb-1.5">የአገልግሎት ዓይነት *</label>
+                                <select id="serviceCategory" name="category" required class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/15 outline-none text-sm bg-white">
+                                    <option value="የጸሎት ርዕስ">የጸሎት ርዕስ (ለሕሙማን፣ ለቤተሰብ፣ ለመንገደኛ)</option>
+                                    <option value="የጥምቀት ቀጠሮ">የጥምቀት ቀጠሮ (ክርስትና ለማንሣት)</option>
+                                    <option value="የንስሐ አባት ጥያቄ">የንስሐ አባት ጥያቄ (ንስሐ አባት ለመያዝ)</option>
+                                    <option value="የተክሊል ቀጠሮ">የሥርዓተ ተክሊል (ጋብቻ) ቀጠሮ</option>
+                                    <option value="ሌላ">ሌላ መንፈሳዊ ጥያቄ</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="prayerMessage" class="block text-sm font-bold text-eotc-charcoal mb-1.5">መልዕክትዎን ወይም የጸሎት ርዕስዎን ይጻፉ *</label>
+                                <textarea id="prayerMessage" name="message" rows="4" required placeholder="የጸሎት ርዕስዎን ወይም የሚፈልጉትን አገልግሎት ዝርዝር እዚህ ይጻፉ..." class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/15 outline-none text-sm"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-eotc-crimson hover:bg-eotc-crimsonDark text-white font-bold py-4 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2.5 cursor-pointer text-base">
+                                <i data-lucide="send" class="w-5 h-5 text-eotc-goldLight"></i>
+                                <span>መልዕክቱን ወደ ሰበካ ጉባኤ ይላኩ</span>
+                            </button>
+                        </form>
+
+                        <div id="form-confirmation" class="hidden mt-6 p-6 rounded-2xl bg-eotc-green/10 border border-eotc-green text-eotc-charcoal">
+                            <div class="flex items-start gap-3.5">
+                                <div class="p-2 rounded-full bg-eotc-green text-white shrink-0">
+                                    <i data-lucide="check" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-liturgical font-bold text-lg text-eotc-green mb-1">መልዕክትዎ በሰላም ደርሶናል!</h4>
+                                    <p class="text-sm text-stone-700 leading-relaxed">
+                                        እግዚአብሔር ይባርክዎ! የጸሎት ርዕስዎ ለካህናት አባቶችና ለሰበካ ጉባኤው ጽ/ቤት ተላልፏል። በቅዳሴና በጸሎት ሰዓት ይታሰብልዎታል።
+                                    </p>
+                                    <button onclick="resetPrayerForm()" class="mt-3 text-xs font-bold text-eotc-crimson underline hover:text-eotc-charcoal cursor-pointer">
+                                        ተጨማሪ መልዕክት ይላኩ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-eotc-charcoal text-stone-300">
+        <div class="tibeb-border w-full"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-10 border-b border-stone-800">
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-eotc-crimson border border-eotc-gold flex items-center justify-center text-eotc-goldLight overflow-hidden shrink-0">
+                            <img src="./kidiye.png"
+                                 alt="የቤተክርስቲያን አርማ"
+                                 class="w-full h-full object-cover"
+                                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <svg class="hidden w-7 h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M32 4L35 12H41L37 17L40 22H34V27H39L44 23V29L50 26L48 32L50 38L44 35V41L39 37H34V44H39L35 50L32 58L29 50L25 44H30V37H25L20 41V35L14 38L16 32L14 26L20 29V23L25 27H30V22H24L27 17L23 12H29L32 4Z" stroke="currentColor" stroke-width="2.5"/>
+                                <circle cx="32" cy="32" r="4" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="block font-liturgical text-lg font-bold text-white">ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል</span>
+                            <span class="block text-xs text-eotc-goldLight">የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-stone-400 max-w-md leading-relaxed">
+                        የሊቀ መላእክት ቅዱስ ሩፋኤል ጥበቃና ምልጃ፣ የእመቤታችን የቅድስት ድንግል ማርያም አማላጅነት አይለየን። የእግዚአብሔር ሰላምና በረከት በሁላችን ላይ ይሁን!
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-liturgical text-white font-bold text-sm mb-4">ፈጣን ማስፈንጠሪያዎች</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-eotc-goldLight transition-colors">መነሻ</a></li>
+                        <li><a href="#about" class="hover:text-eotc-goldLight transition-colors">ስለ ደብራችን</a></li>
+                        <li><a href="#ministries" class="hover:text-eotc-goldLight transition-colors">አገልግሎቶችና ምሥጢራት</a></li>
+                        <li><a href="#schedule" class="hover:text-eotc-goldLight transition-colors">የቅዳሴና የጸሎት ሰዓታት</a></li>
+                        <li><a href="#feasts" class="hover:text-eotc-goldLight transition-colors">ዓበይት በዓላት</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-liturgical text-white font-bold text-sm mb-4">መገኛ እና ሰዓታት</h4>
+                    <ul class="space-y-2.5 text-sm text-stone-400">
+                        <li>ዲላ ፣ ዋለሜ፣</li>
+                        <li>እሑድ ቅዳሴ፡ ከንጋቱ 12፡00</li>
+                        <li>ረቡዕና ዓርብ፡ ከንጋቱ 12፡00</li>
+                        <li>ስልክ፡ +251 988 70 46 96</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+                <p>© 2019 ዓ.ም ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን። መብቱ በሕግ የተጠበቀ ነው።</p>
+                <p class="text-eotc-goldLight font-medium">✠ ወስብሐት ለእግዚአብሔር ✠</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL 1: SERVICE & SACRAMENT DETAILS ==================== -->
+    <div id="service-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+        <div class="bg-eotc-parchment rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border-2 border-eotc-gold relative">
+            <button onclick="closeServiceModal()" class="absolute top-5 right-5 p-2 rounded-xl text-stone-500 hover:text-eotc-charcoal hover:bg-stone-200 transition-colors cursor-pointer">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div id="service-modal-body" class="space-y-4"></div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 2: LIVE STREAM MODAL ==================== -->
+    <div id="live-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-eotc-charcoal text-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border-2 border-eotc-gold/60 relative">
+            <button onclick="closeLiveModal()" class="absolute top-5 right-5 p-2 rounded-xl text-stone-400 hover:text-white hover:bg-stone-800 transition-colors cursor-pointer">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div class="space-y-5">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-eotc-crimson text-eotc-goldLight text-xs font-bold">
+                    <span class="w-2 h-2 rounded-full bg-eotc-goldLight animate-ping"></span>
+                    <span>የደብራችን የቀጥታ ስርጭት (YouTube / Live)</span>
+                </div>
+                <h3 class="font-liturgical text-2xl font-bold">ሥርዓተ ቅዳሴና ስብከተ ወንጌል በቀጥታ</h3>
+                <div class="aspect-video bg-stone-950 rounded-2xl border border-eotc-gold/30 flex flex-col items-center justify-center p-6 text-center">
+                    <div class="w-16 h-16 rounded-full bg-eotc-crimson/30 text-eotc-goldLight flex items-center justify-center mb-3 border border-eotc-gold/40">
+                        <i data-lucide="tv" class="w-8 h-8"></i>
+                    </div>
+                    <p class="font-liturgical font-bold text-base text-white mb-1">ቀጣይ የቀጥታ ስርጭት፡ እሑድ ከንጋቱ 12፡00 ሰዓት</p>
+                    <p class="text-xs text-stone-400 max-w-sm leading-relaxed">
+                        በውጭ ሀገርና በተለያዩ ምክንያቶች በአካል መገኘት የማይችሉ ምዕመናን በደብራችን ኦፊሴላዊ የዩቲዩብ ቻናል ሥርዓተ ቅዳሴውን በቀጥታ መከታተል ይችላሉ።
+                    </p>
+                </div>
+                <div class="flex justify-end">
+                    <button onclick="closeLiveModal()" class="px-6 py-2.5 bg-eotc-gold hover:bg-eotc-goldLight text-eotc-charcoal font-bold rounded-xl text-sm cursor-pointer">
+                        እሺ፣ ዝጋ
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-eotc-charcoal text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-eotc-gold text-sm font-medium flex items-center gap-2.5">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-eotc-goldLight shrink-0"></i>
+        <span id="toast-text"></span>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        lucide.createIcons();
+
+        // ==================== AUTHENTICATION (LOGIN / REGISTER) ====================
+        function switchAuthTab(tab) {
+            const loginForm = document.getElementById('login-form');
+            const regForm = document.getElementById('register-form');
+            const tabLogin = document.getElementById('tab-login');
+            const tabReg = document.getElementById('tab-register');
+            const alertBox = document.getElementById('auth-alert');
+            alertBox.classList.add('hidden');
+
+            if (tab === 'login') {
+                loginForm.classList.remove('hidden');
+                regForm.classList.add('hidden');
+                tabLogin.className = 'py-2 rounded-lg text-sm font-bold bg-eotc-crimson text-white shadow transition-all cursor-pointer';
+                tabReg.className = 'py-2 rounded-lg text-sm font-bold text-eotc-charcoal hover:bg-white/60 transition-all cursor-pointer';
+            } else {
+                loginForm.classList.add('hidden');
+                regForm.classList.remove('hidden');
+                tabReg.className = 'py-2 rounded-lg text-sm font-bold bg-eotc-green text-white shadow transition-all cursor-pointer';
+                tabLogin.className = 'py-2 rounded-lg text-sm font-bold text-eotc-charcoal hover:bg-white/60 transition-all cursor-pointer';
+            }
+        }
+
+        function showAuthAlert(msg, isError = true) {
+            const box = document.getElementById('auth-alert');
+            box.textContent = msg;
+            box.className = isError
+                ? 'mb-4 p-3 rounded-xl text-xs font-semibold bg-red-100 text-red-800 border border-red-200'
+                : 'mb-4 p-3 rounded-xl text-xs font-semibold bg-emerald-100 text-emerald-900 border border-emerald-200';
+            box.classList.remove('hidden');
+        }
+
+        function unlockWebsite() {
+            document.getElementById('auth-overlay').classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        function handleRegister(event) {
+            event.preventDefault();
+            const name = document.getElementById('reg-name').value.trim();
+            const email = document.getElementById('reg-email').value.trim().toLowerCase();
+            const password = document.getElementById('reg-password').value;
+
+            const users = JSON.parse(localStorage.getItem('church_users') || '[]');
+            if (users.some(u => u.email === email)) {
+                showAuthAlert('ይህ ኢሜይል/ስልክ ቀደም ብሎ ተመዝግቧል። እባክዎ በ"ግባ" ይሞክሩ።', true);
+                return;
+            }
+
+            users.push({ name, email, password });
+            localStorage.setItem('church_users', JSON.stringify(users));
+            localStorage.setItem('church_session', JSON.stringify({ name, email }));
+
+            showAuthAlert('በተሳካ ሁኔታ ተመዝግበዋል! እንኳን በደህና መጡ።', false);
+            setTimeout(unlockWebsite, 600);
+        }
+
+        function handleLogin(event) {
+            event.preventDefault();
+            const email = document.getElementById('login-email').value.trim().toLowerCase();
+            const password = document.getElementById('login-password').value;
+
+            const users = JSON.parse(localStorage.getItem('church_users') || '[]');
+            const user = users.find(u => u.email === email && u.password === password);
+
+            if (!user) {
+                showAuthAlert('ኢሜይል/ስልክ ወይም የይለፍ ቃል ትክክል አይደለም።', true);
+                return;
+            }
+
+            localStorage.setItem('church_session', JSON.stringify({ name: user.name, email: user.email }));
+            unlockWebsite();
+        }
+
+        function enterAsGuest() {
+            localStorage.setItem('church_session', JSON.stringify({ name: 'እንግዳ', email: 'guest' }));
+            unlockWebsite();
+        }
+
+        function handleLogout() {
+            localStorage.removeItem('church_session');
+            document.getElementById('auth-overlay').classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        if (localStorage.getItem('church_session')) {
+            unlockWebsite();
+        }
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+            document.getElementById('icon-open').classList.toggle('hidden');
+            document.getElementById('icon-close').classList.toggle('hidden');
+        }
+
+        function closeMobileMenu() {
+            document.getElementById('mobile-menu').classList.add('hidden');
+            document.getElementById('icon-open').classList.remove('hidden');
+            document.getElementById('icon-close').classList.add('hidden');
+        }
+
+        // Live Stream Modal
+        function openLiveModal() {
+            const m = document.getElementById('live-modal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+
+        function closeLiveModal() {
+            const m = document.getElementById('live-modal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        // Detailed Service & Sacrament Data
+        const serviceDetails = {
+            liturgy: {
+                badge: 'ምሥጢረ ቁርባንና አምልኮ',
+                title: 'ሥርዓተ ቅዳሴና ማኅሌት',
+                description: 'በቤተክርስቲያናችን ዘወትር እሑድ፣ ረቡዕ እና ዓርብ እንዲሁም በወርኃዊና ዓመታዊ በዓላት ሥርዓተ ቅዳሴ ይከናወናል። ቅዱስ ቁርባን ለመቀበል የሚፈልጉ ምዕመናን በንስሐ አባታቸው ተመክረውና የ18 ሰዓት ጾም ጹመው መቅረብ ይኖርባቸዋል።',
+                schedule: 'እሑድ ከሌሊቱ 10፡00 (ማኅሌት) | 12፡00 (ቅዳሴ)',
+                requirements: 'ነጭ ነጠላ ለብሶ መገኘትና ሥርዓተ ቤተክርስቲያንን መጠበቅ',
+                contact: 'የሰበካ ጉባኤ ጽ/ቤት፡ +251 988 70 46 96'
+            },
+            baptism: {
+                badge: 'ምሥጢረ ጥምቀትና ንስሐ',
+                title: 'ምሥጢረ ጥምቀት (ክርስትና) እና የንስሐ አባት አገልግሎት',
+                description: 'በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ሥርዓት መሠረት ወንድ ልጅ በ40 ቀኑ፣ ሴት ልጅ በ80 ቀኗ ክርስትና ይነሣሉ። እንዲሁም ለምዕመናን የንስሐ አባት የመመደብ አገልግሎት በጽ/ቤታችን ይሰጣል።',
+                schedule: 'ዘወትር እሑድ ከቅዳሴ በፊት (ንጋት 11፡30 ሰዓት)',
+                requirements: 'የሕፃኑ የልደት ማስረጃ፣ ኦርቶዶክሳዊ የክርስትና አባት/እናት እና ቀድሞ በጽ/ቤት መመዝገብ',
+                contact: 'የጥምቀት መመዝገቢያ ክፍል፡ +251 948 28 98 88'
+            },
+            matrimony: {
+                badge: 'ምሥጢረ ተክሊል',
+                title: 'ሥርዓተ ተክሊል (ቅዱስ ጋብቻ)',
+                description: 'ክርስቲያናዊ ጋብቻ በቅዱስ ቁርባንና በጸሎተ ተክሊል የሚፈጸም ታላቅ ምሥጢር ነው። ተጋቢዎች ከሠርጋቸው ቢያንስ ከ1 ወር በፊት በደብራችን በመመዝገብ የቅድመ-ጋብቻ ትምህርት መውሰድ ይኖርባቸዋል።',
+                schedule: 'በተጋቢዎች ምርጫና በቤተክርስቲያን የቀን መቁጠሪያ መሠረት (ከአጽዋማት ውጭ)',
+                requirements: 'የሁለቱም ተጋቢዎች የንስሐ አባት ደብዳቤ፣ የጥምቀት ምስክር ወረቀትና የቅድመ-ጋብቻ ሥልጠና',
+                contact: 'የጋብቻና ቤተሰብ አገልግሎት ክፍል፡ +251 9 48 28 98 88'
+            },
+            sundayschool: {
+                badge: 'የሰንበት ትምህርት ቤት',
+                title: 'ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል ሰንበት ትምህርት ቤት',
+                description: 'ሕፃናት፣ ታዳጊዎች፣ ወጣቶችና ጎልማሶች የቤተክርስቲያናቸውን ታሪክ፣ ዶግማ፣ ቀኖና እና ሥነ-ምግባር የሚማሩበት እንዲሁም በመዝሙርና በበጎ አድራጎት የሚያገለግሉበት ክፍል ነው።',
+                schedule: 'እሑድ ከቅዳሴ በኋላ ከጠዋቱ 3፡30 - 5፡30 እና ቅዳሜ ከሰዓት 8፡00',
+                requirements: 'ማንኛውም ኦርቶዶክሳዊ ወጣትና ሕፃን በነፃ መመዝገብ ይችላል',
+                contact: 'የሰንበት ትምህርት ቤት ጽ/ቤት፡ +251 988 70 46 96'
+            },
+            abinet: {
+                badge: 'ጥንታዊ የቤተክርስቲያን ትምህርት',
+                title: 'የአብነት ትምህርት ቤት (ንባብ፣ ዜማ፣ ቅኔ)',
+                description: 'የቤተክርስቲያን ሊቃውንትን የሚያፈራው የአብነት ትምህርት ቤታችን ለቀንና ለማታ ተማሪዎች የንባብ፣ የዳዊት፣ የውዳሴ ማርያም፣ የቅዳሴ ዜማ እና የቅኔ ትምህርት ይሰጣል።',
+                schedule: 'ዘወትር ከሰኞ እስከ ቅዳሜ (ጠዋት እና ከምሽቱ 11፡30 - 1፡30)',
+                requirements: 'ፍላጎት ያለው ማንኛውም ሰው መማር ይችላል',
+                contact: 'መምህረ አብነት ሊቀ ሊቃውንት ተክለ ሃይማኖት'
+            },
+            charity: {
+                badge: 'ምግባረ ሠናይ',
+                title: 'የበጎ አድራጎትና የአረጋውያን እንክብካቤ',
+                description: '“ከእነዚህ ከሁሉ ከሚያንሱ ከወንድሞቼ ለአንዱ እንኳ ስላደረጋችሁት ለእኔ አደረጋችሁት” (ማቴ 25፥40) በሚለው ቃል መሠረት በደብራችን ዙሪያ የሚገኙ አረጋውያንንና ሕፃናትን እንደግፋለን።',
+                schedule: 'በየወሩ በ13 እና በ16 ቀን የፍቅር ማዕድ እና ሳምንታዊ ድጋፍ',
+                requirements: 'በገንዘብ፣ በቁሳቁስ ወይም በጉልበት መሳተፍ ይቻላል',
+                contact: 'የልማትና በጎ አድራጎት ኮሚቴ፡ +251 948 28 98 88'
+            }
+        };
+
+        function openServiceModal(key) {
+            const item = serviceDetails[key];
+            if (!item) return;
+
+            const body = document.getElementById('service-modal-body');
+            body.innerHTML = `
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-eotc-crimson/10 text-eotc-crimson text-xs font-bold">
+                    ✠ ${item.badge}
+                </div>
+                <h3 class="font-liturgical text-2xl font-bold text-eotc-charcoal">${item.title}</h3>
+                <p class="text-stone-700 text-sm leading-relaxed">${item.description}</p>
+                <div class="bg-white p-4 rounded-2xl border border-eotc-gold/40 space-y-2.5 text-xs sm:text-sm">
+                    <div><strong class="text-eotc-crimson">የአገልግሎት ሰዓት፡</strong> <span class="text-stone-700">${item.schedule}</span></div>
+                    <div><strong class="text-eotc-crimson">ቅድመ ሁኔታዎች፡</strong> <span class="text-stone-700">${item.requirements}</span></div>
+                    <div><strong class="text-eotc-crimson">መገኛ / ስልክ፡</strong> <span class="text-stone-700">${item.contact}</span></div>
+                </div>
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                    <a href="#contact" onclick="closeServiceModal()" class="flex-1 text-center bg-eotc-crimson hover:bg-eotc-crimsonDark text-white font-bold py-3 px-4 rounded-xl text-sm transition-colors">
+                        ቀጠሮ ይያዙ / መልዕክት ይላኩ
+                    </a>
+                    <button onclick="closeServiceModal()" class="px-5 py-3 bg-stone-200 hover:bg-stone-300 text-eotc-charcoal font-bold rounded-xl text-sm transition-colors cursor-pointer">
+                        ዝጋ
+                    </button>
+                </div>
+            `;
+
+            const modal = document.getElementById('service-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeServiceModal() {
+            const modal = document.getElementById('service-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Toggle Feast Reminder Button
+        const remindedFeasts = {};
+        function toggleReminder(id, feastName) {
+            const btn = document.getElementById(`remind-btn-${id}`);
+            remindedFeasts[id] = !remindedFeasts[id];
+
+            if (remindedFeasts[id]) {
+                btn.classList.add('bg-eotc-gold', 'text-eotc-charcoal', 'border-eotc-gold');
+                btn.innerHTML = `<i data-lucide="bell-ring" class="w-4 h-4"></i><span>ማስታወሻ ተይዟል ✓</span>`;
+                showToast(`ለ“${feastName}” ማስታወሻ ተይዟል!`);
+            } else {
+                btn.classList.remove('bg-eotc-gold', 'text-eotc-charcoal', 'border-eotc-gold');
+                btn.innerHTML = `<i data-lucide="bell" class="w-4 h-4"></i><span>በዓሉን አስታውሰኝ</span>`;
+                showToast('ማስታወሻው ተሰርዟል።');
+            }
+            lucide.createIcons();
+        }
+
+        // Copy Bank Account to Clipboard
+        function copyAccount(text, label) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            showToast(`${label} (${text}) ተቀድቷል!`);
+        }
+
+        // Prayer Form Submission (Formspree + Fallback)
+        async function submitPrayerForm(e) {
+            e.preventDefault();
+            const form = e.target;
+
+            if (form.action.includes('YOUR_FORM_ID')) {
+                form.classList.add('hidden');
+                document.getElementById('form-confirmation').classList.remove('hidden');
+                showToast('ማሳሰቢያ፡ የFormspree ID ገና አልተቀየረም (የሙከራ ማረጋገጫ ታይቷል)።');
+                lucide.createIcons();
+                return;
+            }
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    form.classList.add('hidden');
+                    document.getElementById('form-confirmation').classList.remove('hidden');
+                    showToast('የጸሎት ርዕስዎ ወደ ኢሜይል በተሳካ ሁኔታ ተልኳል!');
+                    lucide.createIcons();
+                } else {
+                    showToast('መልዕክቱን መላክ አልተቻለም። እባክዎ እንደገና ይሞክሩ።');
+                }
+            } catch (err) {
+                showToast('የኢንተርኔት ግንኙነት ችግር አጋጥሟል።');
+            }
+        }
+
+        function resetPrayerForm() {
+            const form = document.getElementById('prayer-form');
+            form.reset();
+            form.classList.remove('hidden');
+            document.getElementById('form-confirmation').classList.add('hidden');
+        }
+
+        // Toast Helper
+        let toastTimer;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-text').textContent = message;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        // Close modals when clicking outside
+        window.addEventListener('click', function(e) {
+            if (e.target === document.getElementById('service-modal')) closeServiceModal();
+            if (e.target === document.getElementById('live-modal')) closeLiveModal();
+        });
+    </script>
+</body>
+</html>
