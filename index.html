@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ዲላ ኪዳነምህረት ቤተ ክርስቲያን | ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል</title>
-    <meta name="description" content="በዲላ ዋለሜ የሚገኘው የሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ኦፊሴላዊ ድረ-ገጽ። የቅዳሴ ሰዓታት፣ በዓላት፣ አገልግሎቶችና የጸሎት መልዕክት።">
-    <meta name="keywords" content="ዲላ ኪዳነምህረት ቤተ ክርስቲያን, ኪዳነ ምህረት ዲላ, ቅዱስ ሩፋኤል ዲላ, ዋለሜ ቤተክርስቲያን, EOTC Dilla">
+    <title>ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን</title>
+    <meta name="description" content="የሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ኦፊሴላዊ ድረ-ገጽ — የቅዳሴ ሰዓታት፣ በዓላት፣ አገልግሎቶችና የጸሎት መልዕክት።">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://dilla-kidanemhret-church-92878.web.app/">
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="./kidiye.png">
     <!-- Tailwind CSS -->
@@ -51,27 +52,38 @@
         h1, h2, h3, h4, .font-liturgical {
             font-family: 'Noto Serif Ethiopic', serif;
         }
+        /* Traditional Ethiopian Tibeb Geometric Border */
         .tibeb-border {
             height: 10px;
             background: repeating-linear-gradient(
                 90deg,
-                #7A1C1C 0px, #7A1C1C 18px,
-                #C8963E 18px, #C8963E 24px,
-                #1F5E3B 24px, #1F5E3B 42px,
-                #C8963E 42px, #C8963E 48px,
-                #FAF7F0 48px, #FAF7F0 54px
+                #7A1C1C 0px,
+                #7A1C1C 18px,
+                #C8963E 18px,
+                #C8963E 24px,
+                #1F5E3B 24px,
+                #1F5E3B 42px,
+                #C8963E 42px,
+                #C8963E 48px,
+                #FAF7F0 48px,
+                #FAF7F0 54px
             );
         }
         .tibeb-thin {
             height: 5px;
             background: repeating-linear-gradient(
                 90deg,
-                #1F5E3B 0px, #1F5E3B 14px,
-                #C8963E 14px, #C8963E 20px,
-                #7A1C1C 20px, #7A1C1C 34px,
-                #C8963E 34px, #C8963E 40px
+                #1F5E3B 0px,
+                #1F5E3B 14px,
+                #C8963E 14px,
+                #C8963E 20px,
+                #7A1C1C 20px,
+                #7A1C1C 34px,
+                #C8963E 34px,
+                #C8963E 40px
             );
         }
+        /* Updated Hero Background with Corrected Church Photo */
         .hero-liturgical {
             background-color: #1C1410;
             background-image:
@@ -80,6 +92,7 @@
             background-size: cover;
             background-position: center;
         }
+        /* Basic Image Drag & Selection Protection */
         img {
             -webkit-user-drag: none;
             user-select: none;
@@ -99,9 +112,13 @@
         <div class="bg-eotc-parchment border-2 border-eotc-gold/60 rounded-3xl max-w-md w-full shadow-2xl overflow-hidden my-auto">
             <div class="tibeb-thin w-full"></div>
             <div class="p-6 sm:p-8">
+                <!-- Logo & Church Name -->
                 <div class="text-center mb-6">
                     <div class="w-16 h-16 rounded-full border-2 border-eotc-gold shadow-md mx-auto mb-3 bg-eotc-crimson flex items-center justify-center overflow-hidden">
-                        <img src="./kidiye.png" alt="የቤተክርስቲያን አርማ" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <img src="./kidiye.png"
+                             alt="የቤተክርስቲያን አርማ"
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
                         <svg class="hidden w-9 h-9 text-eotc-goldLight" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M32 4L35 12H41L37 17L40 22H34V27H39L44 23V29L50 26L48 32L50 38L44 35V41L39 37H34V44H39L35 50L32 58L29 50L25 44H30V37H25L20 41V35L14 38L16 32L14 26L20 29V23L25 27H30V22H24L27 17L23 12H29L32 4Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
                         </svg>
@@ -112,6 +129,7 @@
                     <p class="text-xs text-eotc-crimson font-semibold mt-1">የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን</p>
                 </div>
 
+                <!-- Switch Tabs -->
                 <div class="grid grid-cols-2 gap-2 bg-eotc-parchmentDark p-1 rounded-xl mb-5 border border-eotc-gold/30">
                     <button id="tab-login" onclick="switchAuthTab('login')" class="py-2 rounded-lg text-sm font-bold bg-eotc-crimson text-white shadow transition-all cursor-pointer">
                         ግባ (Login)
@@ -121,13 +139,14 @@
                     </button>
                 </div>
 
+                <!-- Error / Success Alert -->
                 <div id="auth-alert" class="hidden mb-4 p-3 rounded-xl text-xs font-semibold"></div>
 
                 <!-- LOGIN FORM -->
                 <form id="login-form" onsubmit="handleLogin(event)" class="space-y-4">
                     <div>
-                        <label for="login-email" class="block text-xs font-bold text-eotc-charcoal mb-1.5">ኢሜይል (Email)</label>
-                        <input type="email" id="login-email" required placeholder="name@example.com"
+                        <label for="login-email" class="block text-xs font-bold text-eotc-charcoal mb-1.5">ኢሜይል ወይም ስልክ ቁጥር</label>
+                        <input type="text" id="login-email" required placeholder="name@example.com ወይም +251..."
                             class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/20 outline-none text-sm">
                     </div>
                     <div>
@@ -148,13 +167,13 @@
                             class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/20 outline-none text-sm">
                     </div>
                     <div>
-                        <label for="reg-email" class="block text-xs font-bold text-eotc-charcoal mb-1.5">ኢሜይል (Email)</label>
-                        <input type="email" id="reg-email" required placeholder="name@example.com"
+                        <label for="reg-email" class="block text-xs font-bold text-eotc-charcoal mb-1.5">ኢሜይል ወይም ስልክ ቁጥር</label>
+                        <input type="text" id="reg-email" required placeholder="name@example.com ወይም +251..."
                             class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/20 outline-none text-sm">
                     </div>
                     <div>
-                        <label for="reg-password" class="block text-xs font-bold text-eotc-charcoal mb-1.5">የይለፍ ቃል (ቢያንስ 6 ፊደላት/ቁጥሮች)</label>
-                        <input type="password" id="reg-password" minlength="6" required placeholder="የይለፍ ቃል ይፍጠሩ"
+                        <label for="reg-password" class="block text-xs font-bold text-eotc-charcoal mb-1.5">የይለፍ ቃል (ቢያንስ 4 ፊደላት/ቁጥሮች)</label>
+                        <input type="password" id="reg-password" minlength="4" required placeholder="የይለፍ ቃል ይፍጠሩ"
                             class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:border-eotc-crimson focus:ring-2 focus:ring-eotc-crimson/20 outline-none text-sm">
                     </div>
                     <button type="submit" class="w-full bg-eotc-green hover:bg-emerald-800 text-white border border-eotc-gold/50 font-bold py-3.5 rounded-xl shadow-lg transition-all cursor-pointer">
@@ -162,6 +181,7 @@
                     </button>
                 </form>
 
+                <!-- Guest Skip Option -->
                 <div class="mt-5 pt-4 border-t border-eotc-gold/25 text-center">
                     <button onclick="enterAsGuest()" class="text-xs font-semibold text-stone-600 hover:text-eotc-crimson underline cursor-pointer">
                         ያለ ምዝገባ እንደ እንግዳ ይቀጥሉ
@@ -177,9 +197,13 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
+                <!-- Logo: kidiye.png with SVG fallback -->
                 <a href="#home" class="flex items-center gap-3.5 group">
                     <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-eotc-crimson to-eotc-crimsonDark border-2 border-eotc-gold flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform shrink-0 overflow-hidden">
-                        <img src="./kidiye.png" alt="የቤተክርስቲያን አርማ" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                        <img src="./kidiye.png"
+                             alt="የቤተክርስቲያን አርማ"
+                             class="w-full h-full object-cover"
+                             onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
                         <svg class="hidden w-8 h-8 text-eotc-goldLight" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M32 4L35 12H41L37 17L40 22H34V27H39L44 23V29L50 26L48 32L50 38L44 35V41L39 37H34V44H39L35 50L32 58L29 50L25 44H30V37H25L20 41V35L14 38L16 32L14 26L20 29V23L25 27H30V22H24L27 17L23 12H29L32 4Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
                             <circle cx="32" cy="32" r="4.5" stroke="currentColor" stroke-width="2"/>
@@ -192,6 +216,7 @@
                     </div>
                 </a>
 
+                <!-- Desktop Navigation Links -->
                 <nav class="hidden lg:flex items-center space-x-6">
                     <a href="#home" class="text-sm font-medium text-stone-200 hover:text-eotc-goldLight transition-colors py-2">መነሻ</a>
                     <a href="#about" class="text-sm font-medium text-stone-200 hover:text-eotc-goldLight transition-colors py-2">ስለ ደብራችን</a>
@@ -201,6 +226,7 @@
                     <a href="#contact" class="text-sm font-medium text-stone-200 hover:text-eotc-goldLight transition-colors py-2">የጸሎት መልዕክት</a>
                 </nav>
 
+                <!-- Action Buttons & Mobile Menu Trigger -->
                 <div class="flex items-center gap-2.5">
                     <button onclick="openLiveModal()" class="hidden sm:inline-flex items-center gap-2 bg-eotc-crimson hover:bg-red-800 text-white border border-eotc-gold/60 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md transition-all cursor-pointer">
                         <span class="relative flex h-2.5 w-2.5">
@@ -223,6 +249,7 @@
             </div>
         </div>
 
+        <!-- Mobile Dropdown Drawer -->
         <div id="mobile-menu" class="hidden lg:hidden bg-eotc-charcoal border-t border-stone-800 px-4 pt-3 pb-6 space-y-2 shadow-2xl">
             <a href="#home" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-stone-800 hover:text-eotc-goldLight">መነሻ</a>
             <a href="#about" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-base font-medium text-stone-200 hover:bg-stone-800 hover:text-eotc-goldLight">ስለ ደብራችን</a>
@@ -246,12 +273,13 @@
     <!-- ==================== HERO SECTION ==================== -->
     <section id="home" class="hero-liturgical relative text-white overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32 relative z-10 text-center">
+
             <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-eotc-charcoal/80 border border-eotc-gold/50 text-eotc-goldLight text-xs sm:text-sm font-semibold mb-6 shadow-lg">
                 <span>✠ በስመ አብ ወወልድ ወመንፈስ ቅዱስ አሐዱ አምላክ አሜን! ✠</span>
             </div>
 
             <h1 class="font-liturgical text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight max-w-4xl mx-auto mb-6 drop-shadow">
-                እንኳን ወደ <span class="text-eotc-goldLight">ዲላ ኪዳነምህረት ቤተ ክርስቲያን (ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል)</span> የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን በሰላም መጡ
+                እንኳን ወደ <span class="text-eotc-goldLight">ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል</span> የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን በሰላም መጡ
             </h1>
 
             <div class="max-w-2xl mx-auto bg-eotc-charcoal/75 backdrop-blur-md border border-eotc-gold/40 rounded-2xl p-6 mb-10 shadow-2xl">
@@ -306,13 +334,13 @@
     </section>
 
     <!-- ==================== ABOUT US (ስለ ደብራችን) ==================== -->
-    <section id="about" class="py-20 lg:py-28 bg-eotc-parchment">
+     <section id="about" class="py-20 lg:py-28 bg-eotc-parchment">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-5">
                     <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-eotc-gold/40 bg-eotc-charcoal">
                         <img src="https://images.unsplash.com/photo-1580674285054-bed31e145f59?auto=format&fit=crop&w=900&q=80"
-                             onerror="this.src='https://placehold.co/600x720/7A1C1C/FAF7F0?text=ዲላ+ኪዳነምህረት+ቤተ+ክርስቲያን'"
+                             onerror="this.src='https://placehold.co/600x720/7A1C1C/FAF7F0?text=ደብረ+ሰላም+ቅዱስ+ሚካኤል'"
                              alt="የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን"
                              class="w-full h-[430px] sm:h-[490px] object-cover opacity-90">
                         <div class="absolute inset-0 bg-gradient-to-t from-eotc-charcoal via-eotc-charcoal/30 to-transparent"></div>
@@ -336,7 +364,7 @@
                     </h2>
 
                     <p class="text-stone-700 text-base sm:text-lg leading-relaxed">
-                        ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን የቅዱሳን አባቶቻችንን ሐዋርያዊ ትውፊት፣ ዶግማና ቀኖና ጠብቃ ለምዕመናን መንፈሳዊ አገልግሎት የምትሰጥ ቅድስት ሥፍራ ናት። በደብራችን ዘወትር ሥርዓተ ቅዳሴ፣ ማኅሌት፣ ሰዓታት እና የወንጌል ትምህርት በስፋት ይሰጣል።
+                       ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን የቅዱሳን አባቶቻችንን ሐዋርያዊ ትውፊት፣ ዶግማና ቀኖና ጠብቃ ለምዕመናን መንፈሳዊ አገልግሎት የምትሰጥ ቅድስት ሥፍራ ናት። በደብራችን ዘወትር ሥርዓተ ቅዳሴ፣ ማኅሌት፣ ሰዓታት እና የወንጌል ትምህርት በስፋት ይሰጣል።
                     </p>
 
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
@@ -581,7 +609,7 @@
         </div>
     </section>
 
-    <!-- ==================== UPCOMING ORTHODOX FEASTS (GOOGLE CALENDAR) ==================== -->
+    <!-- ==================== UPCOMING ORTHODOX FEASTS ==================== -->
     <section id="feasts" class="py-20 lg:py-28 bg-eotc-parchment">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
@@ -592,7 +620,7 @@
                     መጪ ዓበይት የቤተክርስቲያን በዓላት
                 </h2>
                 <p class="text-stone-700 text-base sm:text-lg">
-                    በቅርቡ የሚከበሩ ታላላቅ ክብረ በዓላትን ይመልከቱ፤ እንዲሁም “በዓሉን አስታውሰኝ” የሚለውን ቁልፍ በመጫን በGoogle Calendar ላይ ማስታወሻ ያስቀምጡ።
+                    በቅርቡ የሚከበሩ ታላላቅ ክብረ በዓላትን ይመልከቱ፤ እንዲሁም “በዓሉን አስታውሰኝ” የሚለውን ቁልፍ በመጫን ማስታወሻ ያስቀምጡ።
                 </p>
             </div>
 
@@ -740,7 +768,7 @@
                             <i data-lucide="map-pin" class="w-5 h-5 text-eotc-crimson shrink-0 mt-0.5"></i>
                             <div>
                                 <strong class="block text-eotc-charcoal">አድራሻችን፡</strong>
-                                <span class="text-stone-600">ዲላ ፣ ዋለሜ፣ ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል ቤተክርስቲያን ሰበካ ጉባኤ ጽ/ቤት</span>
+                                <span class="text-stone-600"> ዲላ ፣ ዋለሜ፣ ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል ቤተክርስቲያን ሰበካ ጉባኤ ጽ/ቤት</span>
                             </div>
                         </div>
                         <div class="flex items-start gap-3">
@@ -836,7 +864,10 @@
                 <div class="md:col-span-2 space-y-4">
                     <div class="flex items-center gap-3.5">
                         <div class="w-11 h-11 rounded-xl bg-eotc-crimson border border-eotc-gold flex items-center justify-center text-eotc-goldLight overflow-hidden shrink-0">
-                            <img src="./kidiye.png" alt="የቤተክርስቲያን አርማ" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
+                            <img src="./kidiye.png"
+                                 alt="የቤተክርስቲያን አርማ"
+                                 class="w-full h-full object-cover"
+                                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
                             <svg class="hidden w-7 h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M32 4L35 12H41L37 17L40 22H34V27H39L44 23V29L50 26L48 32L50 38L44 35V41L39 37H34V44H39L35 50L32 58L29 50L25 44H30V37H25L20 41V35L14 38L16 32L14 26L20 29V23L25 27H30V22H24L27 17L23 12H29L32 4Z" stroke="currentColor" stroke-width="2.5"/>
                                 <circle cx="32" cy="32" r="4" stroke="currentColor" stroke-width="2"/>
@@ -875,7 +906,7 @@
             </div>
 
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
-                <p>© 2019 ዓ.ም ዲላ ኪዳነምህረት ቤተ ክርስቲያን (ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን)። መብቱ በሕግ የተጠበቀ ነው።</p>
+                <p>© 2019 ዓ.ም ሰአሊተ ምህረት ቅድስት ኪዳነ ምህረት ወቅዱስ ሩፋኤል የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን። መብቱ በሕግ የተጠበቀ ነው።</p>
                 <p class="text-eotc-goldLight font-medium">✠ ወስብሐት ለእግዚአብሔር ✠</p>
             </div>
         </div>
@@ -927,22 +958,27 @@
         <span id="toast-text"></span>
     </div>
 
-    <!-- ==================== UI, SERVICES, CALENDAR & FORM SCRIPTS ==================== -->
+    <!-- ==================== JAVASCRIPT ==================== -->
     <script>
         lucide.createIcons();
 
+        // ==================== AUTHENTICATION (LOGIN / REGISTER) ====================
         function switchAuthTab(tab) {
             const loginForm = document.getElementById('login-form');
             const regForm = document.getElementById('register-form');
             const tabLogin = document.getElementById('tab-login');
             const tabReg = document.getElementById('tab-register');
-            document.getElementById('auth-alert').classList.add('hidden');
+            const alertBox = document.getElementById('auth-alert');
+            alertBox.classList.add('hidden');
+
             if (tab === 'login') {
-                loginForm.classList.remove('hidden'); regForm.classList.add('hidden');
+                loginForm.classList.remove('hidden');
+                regForm.classList.add('hidden');
                 tabLogin.className = 'py-2 rounded-lg text-sm font-bold bg-eotc-crimson text-white shadow transition-all cursor-pointer';
                 tabReg.className = 'py-2 rounded-lg text-sm font-bold text-eotc-charcoal hover:bg-white/60 transition-all cursor-pointer';
             } else {
-                loginForm.classList.add('hidden'); regForm.classList.remove('hidden');
+                loginForm.classList.add('hidden');
+                regForm.classList.remove('hidden');
                 tabReg.className = 'py-2 rounded-lg text-sm font-bold bg-eotc-green text-white shadow transition-all cursor-pointer';
                 tabLogin.className = 'py-2 rounded-lg text-sm font-bold text-eotc-charcoal hover:bg-white/60 transition-all cursor-pointer';
             }
@@ -962,33 +998,85 @@
             document.body.classList.remove('overflow-hidden');
         }
 
-        function enterAsGuest() {
-            localStorage.setItem('church_guest', 'true');
+        function handleRegister(event) {
+            event.preventDefault();
+            const name = document.getElementById('reg-name').value.trim();
+            const email = document.getElementById('reg-email').value.trim().toLowerCase();
+            const password = document.getElementById('reg-password').value;
+
+            const users = JSON.parse(localStorage.getItem('church_users') || '[]');
+            if (users.some(u => u.email === email)) {
+                showAuthAlert('ይህ ኢሜይል/ስልክ ቀደም ብሎ ተመዝግቧል። እባክዎ በ"ግባ" ይሞክሩ።', true);
+                return;
+            }
+
+            users.push({ name, email, password });
+            localStorage.setItem('church_users', JSON.stringify(users));
+            localStorage.setItem('church_session', JSON.stringify({ name, email }));
+
+            showAuthAlert('በተሳካ ሁኔታ ተመዝግበዋል! እንኳን በደህና መጡ።', false);
+            setTimeout(unlockWebsite, 600);
+        }
+
+        function handleLogin(event) {
+            event.preventDefault();
+            const email = document.getElementById('login-email').value.trim().toLowerCase();
+            const password = document.getElementById('login-password').value;
+
+            const users = JSON.parse(localStorage.getItem('church_users') || '[]');
+            const user = users.find(u => u.email === email && u.password === password);
+
+            if (!user) {
+                showAuthAlert('ኢሜይል/ስልክ ወይም የይለፍ ቃል ትክክል አይደለም።', true);
+                return;
+            }
+
+            localStorage.setItem('church_session', JSON.stringify({ name: user.name, email: user.email }));
             unlockWebsite();
         }
 
+        function enterAsGuest() {
+            localStorage.setItem('church_session', JSON.stringify({ name: 'እንግዳ', email: 'guest' }));
+            unlockWebsite();
+        }
+
+        function handleLogout() {
+            localStorage.removeItem('church_session');
+            document.getElementById('auth-overlay').classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        if (localStorage.getItem('church_session')) {
+            unlockWebsite();
+        }
+
+        // Mobile Menu Toggle
         function toggleMobileMenu() {
             document.getElementById('mobile-menu').classList.toggle('hidden');
             document.getElementById('icon-open').classList.toggle('hidden');
             document.getElementById('icon-close').classList.toggle('hidden');
         }
+
         function closeMobileMenu() {
             document.getElementById('mobile-menu').classList.add('hidden');
             document.getElementById('icon-open').classList.remove('hidden');
             document.getElementById('icon-close').classList.add('hidden');
         }
 
+        // Live Stream Modal
         function openLiveModal() {
             const m = document.getElementById('live-modal');
             m.classList.remove('hidden');
             m.classList.add('flex');
         }
+
         function closeLiveModal() {
             const m = document.getElementById('live-modal');
             m.classList.add('hidden');
             m.classList.remove('flex');
         }
 
+        // Detailed Service & Sacrament Data
         const serviceDetails = {
             liturgy: {
                 badge: 'ምሥጢረ ቁርባንና አምልኮ',
@@ -1012,7 +1100,7 @@
                 description: 'ክርስቲያናዊ ጋብቻ በቅዱስ ቁርባንና በጸሎተ ተክሊል የሚፈጸም ታላቅ ምሥጢር ነው። ተጋቢዎች ከሠርጋቸው ቢያንስ ከ1 ወር በፊት በደብራችን በመመዝገብ የቅድመ-ጋብቻ ትምህርት መውሰድ ይኖርባቸዋል።',
                 schedule: 'በተጋቢዎች ምርጫና በቤተክርስቲያን የቀን መቁጠሪያ መሠረት (ከአጽዋማት ውጭ)',
                 requirements: 'የሁለቱም ተጋቢዎች የንስሐ አባት ደብዳቤ፣ የጥምቀት ምስክር ወረቀትና የቅድመ-ጋብቻ ሥልጠና',
-                contact: 'የጋብቻና ቤተሰብ አገልግሎት ክፍል፡ +251 948 28 98 88'
+                contact: 'የጋብቻና ቤተሰብ አገልግሎት ክፍል፡ +251 9 48 28 98 88'
             },
             sundayschool: {
                 badge: 'የሰንበት ትምህርት ቤት',
@@ -1043,8 +1131,12 @@
         function openServiceModal(key) {
             const item = serviceDetails[key];
             if (!item) return;
-            document.getElementById('service-modal-body').innerHTML = `
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-eotc-crimson/10 text-eotc-crimson text-xs font-bold">✠ ${item.badge}</div>
+
+            const body = document.getElementById('service-modal-body');
+            body.innerHTML = `
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-eotc-crimson/10 text-eotc-crimson text-xs font-bold">
+                    ✠ ${item.badge}
+                </div>
                 <h3 class="font-liturgical text-2xl font-bold text-eotc-charcoal">${item.title}</h3>
                 <p class="text-stone-700 text-sm leading-relaxed">${item.description}</p>
                 <div class="bg-white p-4 rounded-2xl border border-eotc-gold/40 space-y-2.5 text-xs sm:text-sm">
@@ -1053,79 +1145,85 @@
                     <div><strong class="text-eotc-crimson">መገኛ / ስልክ፡</strong> <span class="text-stone-700">${item.contact}</span></div>
                 </div>
                 <div class="pt-2 flex flex-col sm:flex-row gap-3">
-                    <a href="#contact" onclick="closeServiceModal()" class="flex-1 text-center bg-eotc-crimson hover:bg-eotc-crimsonDark text-white font-bold py-3 px-4 rounded-xl text-sm transition-colors">ቀጠሮ ይያዙ / መልዕክት ይላኩ</a>
-                    <button onclick="closeServiceModal()" class="px-5 py-3 bg-stone-200 hover:bg-stone-300 text-eotc-charcoal font-bold rounded-xl text-sm transition-colors cursor-pointer">ዝጋ</button>
+                    <a href="#contact" onclick="closeServiceModal()" class="flex-1 text-center bg-eotc-crimson hover:bg-eotc-crimsonDark text-white font-bold py-3 px-4 rounded-xl text-sm transition-colors">
+                        ቀጠሮ ይያዙ / መልዕክት ይላኩ
+                    </a>
+                    <button onclick="closeServiceModal()" class="px-5 py-3 bg-stone-200 hover:bg-stone-300 text-eotc-charcoal font-bold rounded-xl text-sm transition-colors cursor-pointer">
+                        ዝጋ
+                    </button>
                 </div>
             `;
+
             const modal = document.getElementById('service-modal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
         }
+
         function closeServiceModal() {
             const modal = document.getElementById('service-modal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
         }
 
+        // Toggle Feast Reminder Button
         const remindedFeasts = {};
-        const feastCalendarData = {
-            1: { title: 'የሊቀ መላእክት ቅዱስ ገብርኤል ዓመታዊ ክብረ በዓል (ዲላ ኪዳነምህረት)', details: 'በዲላ ዋለሜ ቤተክርስቲያን። ዋዜማ ከ11፡00 | ዕለቱ ከሌሊቱ 9፡00 ጀምሮ።', location: 'ዲላ ዋለሜ፣ ኢትዮጵያ', dates: '20261228T060000Z/20261228T110000Z' },
-            2: { title: 'በዓለ ልደቱ ለእግዚእነ ኢየሱስ ክርስቶስ - ገና (ዲላ ኪዳነምህረት)', details: 'የጌታችን ልደት በዓል ከሌሊቱ 8፡00 ጀምሮ።', location: 'ዲላ ዋለሜ፣ ኢትዮጵያ', dates: '20270107T050000Z/20270107T110000Z' },
-            3: { title: 'ከተራ እና በዓለ ጥምቀት (ዲላ ኪዳነምህረት)', details: 'ከተራ ከቀኑ 9፡00 | ጥምቀት ከሌሊቱ 10፡00።', location: 'ዲላ ዋለሜ፣ ኢትዮጵያ', dates: '20270119T060000Z/20270119T120000Z' }
-        };
-
         function toggleReminder(id, feastName) {
             const btn = document.getElementById(`remind-btn-${id}`);
-            const info = feastCalendarData[id];
             remindedFeasts[id] = !remindedFeasts[id];
+
             if (remindedFeasts[id]) {
                 btn.classList.add('bg-eotc-gold', 'text-eotc-charcoal', 'border-eotc-gold');
                 btn.innerHTML = `<i data-lucide="bell-ring" class="w-4 h-4"></i><span>ማስታወሻ ተይዟል ✓</span>`;
-                if (info) {
-                    const url = new URL('https://calendar.google.com/calendar/render');
-                    url.searchParams.set('action', 'TEMPLATE');
-                    url.searchParams.set('text', info.title);
-                    url.searchParams.set('details', info.details);
-                    url.searchParams.set('location', info.location);
-                    url.searchParams.set('dates', info.dates);
-                    window.open(url.toString(), '_blank', 'noopener,noreferrer');
-                }
-                showToast(`ለ“${feastName}” Google Calendar ተከፍቷል!`);
+                showToast(`ለ“${feastName}” ማስታወሻ ተይዟል!`);
             } else {
                 btn.classList.remove('bg-eotc-gold', 'text-eotc-charcoal', 'border-eotc-gold');
                 btn.innerHTML = `<i data-lucide="bell" class="w-4 h-4"></i><span>በዓሉን አስታውሰኝ</span>`;
+                showToast('ማስታወሻው ተሰርዟል።');
             }
             lucide.createIcons();
         }
 
+        // Copy Bank Account to Clipboard
         function copyAccount(text, label) {
-            if (navigator.clipboard) {
-                navigator.clipboard.writeText(text).then(() => showToast(`${label} (${text}) ተቀድቷል!`));
-            } else {
-                const tempInput = document.createElement('input');
-                tempInput.value = text;
-                document.body.appendChild(tempInput);
-                tempInput.select();
-                document.execCommand('copy');
-                document.body.removeChild(tempInput);
-                showToast(`${label} (${text}) ተቀድቷል!`);
-            }
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            showToast(`${label} (${text}) ተቀድቷል!`);
         }
 
+        // Prayer Form Submission (Formspree + Fallback)
         async function submitPrayerForm(e) {
             e.preventDefault();
             const form = e.target;
+
+            if (form.action.includes('YOUR_FORM_ID')) {
+                form.classList.add('hidden');
+                document.getElementById('form-confirmation').classList.remove('hidden');
+                showToast('ማሳሰቢያ፡ የFormspree ID ገና አልተቀየረም (የሙከራ ማረጋገጫ ታይቷል)።');
+                lucide.createIcons();
+                return;
+            }
+
             try {
-                const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
-                if (res.ok) {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
                     form.classList.add('hidden');
                     document.getElementById('form-confirmation').classList.remove('hidden');
-                    showToast('የጸሎት ርዕስዎ ወደ ኢሜይል ተልኳል!');
+                    showToast('የጸሎት ርዕስዎ ወደ ኢሜይል በተሳካ ሁኔታ ተልኳል!');
                     lucide.createIcons();
                 } else {
-                    showToast('መላክ አልተቻለም። እባክዎ እንደገና ይሞክሩ።');
+                    showToast('መልዕክቱን መላክ አልተቻለም። እባክዎ እንደገና ይሞክሩ።');
                 }
-            } catch {
+            } catch (err) {
                 showToast('የኢንተርኔት ግንኙነት ችግር አጋጥሟል።');
             }
         }
@@ -1137,90 +1235,46 @@
             document.getElementById('form-confirmation').classList.add('hidden');
         }
 
+        // Toast Helper
         let toastTimer;
         function showToast(message) {
             const toast = document.getElementById('toast');
             document.getElementById('toast-text').textContent = message;
             toast.classList.remove('hidden');
             clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => toast.classList.add('hidden'), 3500);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
         }
 
+        // Close modals when clicking outside
         window.addEventListener('click', function(e) {
             if (e.target === document.getElementById('service-modal')) closeServiceModal();
             if (e.target === document.getElementById('live-modal')) closeLiveModal();
         });
     </script>
 
-    <!-- ==================== FIREBASE AUTH & ANALYTICS ==================== -->
+    <!-- ==================== FIREBASE SDK & ANALYTICS ==================== -->
     <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
-        import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-analytics.js";
-        import {
-            getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword,
-            onAuthStateChanged, signOut, updateProfile
-        } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-app.js";
+        import { getAnalytics, isSupported } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-analytics.js";
 
         const firebaseConfig = {
-            apiKey: "AIzaSyDCN4tCC_Pe2_-oLN0GDXok76TJNrw6Og8",
-            authDomain: "dilla-kidanemhret-church.firebaseapp.com",
-            projectId: "dilla-kidanemhret-church",
-            storageBucket: "dilla-kidanemhret-church.firebasestorage.app",
-            messagingSenderId: "257968403406",
-            appId: "1:257968403406:web:db685c160e349d0951f19f",
-            measurementId: "G-CK0Y8JQWRD"
+            apiKey: "AIzaSyA0Nue6bG-z8u3vM3bPDwYtpnr_lFmpzIA",
+            authDomain: "dilla-kidanemhret-church-92878.firebaseapp.com",
+            projectId: "dilla-kidanemhret-church-92878",
+            storageBucket: "dilla-kidanemhret-church-92878.firebasestorage.app",
+            messagingSenderId: "842224769440",
+            appId: "1:842224769440:web:77364c4b9ba9b1a1136cc5",
+            measurementId: "G-W7BNPFNSJW"
         };
 
         const app = initializeApp(firebaseConfig);
-        try {
-            getAnalytics(app);
-        } catch (e) {
-            // Analytics may be skipped on unsupported environments
-        }
-
-        const auth = getAuth(app);
-
-        onAuthStateChanged(auth, (user) => {
-            if (user || localStorage.getItem('church_guest') === 'true') {
-                unlockWebsite();
+        isSupported().then((supported) => {
+            if (supported) {
+                getAnalytics(app);
             }
-        });
-
-        window.handleRegister = async (e) => {
-            e.preventDefault();
-            const name = document.getElementById('reg-name').value.trim();
-            const email = document.getElementById('reg-email').value.trim();
-            const password = document.getElementById('reg-password').value;
-            try {
-                const cred = await createUserWithEmailAndPassword(auth, email, password);
-                await updateProfile(cred.user, { displayName: name });
-                localStorage.removeItem('church_guest');
-                showAuthAlert('በተሳካ ሁኔታ ተመዝግበዋል!', false);
-                unlockWebsite();
-            } catch (err) {
-                showAuthAlert('ስህተት፡ ' + err.message, true);
-            }
-        };
-
-        window.handleLogin = async (e) => {
-            e.preventDefault();
-            const email = document.getElementById('login-email').value.trim();
-            const password = document.getElementById('login-password').value;
-            try {
-                await signInWithEmailAndPassword(auth, email, password);
-                localStorage.removeItem('church_guest');
-                unlockWebsite();
-            } catch (err) {
-                showAuthAlert('ኢሜይል ወይም የይለፍ ቃል ትክክል አይደለም።', true);
-            }
-        };
-
-        window.handleLogout = async () => {
-            localStorage.removeItem('church_guest');
-            await signOut(auth);
-            document.getElementById('auth-overlay').classList.remove('hidden');
-            document.body.classList.add('overflow-hidden');
-        };
+        }).catch(() => {});
     </script>
 </body>
 </html>
